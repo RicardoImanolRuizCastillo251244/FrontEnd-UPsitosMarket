@@ -1,0 +1,281 @@
+/* ===== ESTRUCTURA PRINCIPAL ===== */
+/* Esto hace que el body use todo el alto de la pantalla */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* El contenido principal debe crecer para empujar el footer */
+.contenido {
+  flex: 1;
+  padding-bottom: 40px;
+}
+
+/* ===== ESTILOS DE MEMBRESÍA ===== */
+
+/* Título */
+h2 {
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Tarjeta de membresía */
+
+#contenidoMembresia {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0;
+}
+
+
+.membresia-card {
+  background: #ffffff;
+  border: 1px solid #dadada;
+  border-radius: 12px;
+
+  padding: 18px 20px;
+  width: 85%;
+  margin: 18px auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* Hover sutil */
+.membresia-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  border-color: #fc4b08;
+}
+
+/* Precio */
+.precio {
+  font-size: 30px;
+  font-weight: 700;
+  color: #fc4b08;
+  margin-bottom: 4px;
+}
+
+/* Título */
+.membresia-card h3 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Descripción */
+.descripcionPlan {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #666;
+  line-height: 1.35;
+}
+
+/* Contenedor texto */
+.info-plan {
+  flex: 1;
+}
+
+/* Radio */
+.membresia-card input {
+  width: 24px;
+  height: 24px;
+  accent-color: #fc4b08;
+}
+
+/* Seleccionado */
+.membresia-card.selected {
+  border: none !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.3) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .membresia-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+
+/* Botón pagar */
+.btn-pagar {
+  margin-top: 20px;
+  background: #fc4b08;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.btn-pagar:hover {
+  background: #d93e06;
+  color: white;
+}
+
+.tabs-usuario a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+        /* Header principal - Todo en una sola línea */
+        .contenedor-nav {
+            background-color: #fc4b08;
+            padding: 15px 0;
+        }
+
+        .navbar-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        /* Logo */
+        .navbar-brand-img {
+            height: 60px;
+            width: auto;
+        }
+
+        /* Tabs de usuario - En el centro */
+        .tabs-usuario {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+            justify-content: center;
+        }
+
+        .tabs-usuario .tab {
+            background: transparent;
+            border: none;
+            color: white;
+            font-weight: 600;
+            font-size: 15px;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .tabs-usuario .tab:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .tabs-usuario .active {
+            background: white;
+            color: #fc4b08;
+        }
+
+/* ===== PERFIL ===== */
+.perfil-container {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.circle-iniciales {
+  width: 110px;
+  height: 110px;
+  background: #fc4b08;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#nombreUsuario {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#correoUsuario {
+  font-size: 15px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+/* ===== CAMPOS ===== */
+.info-usuario {
+  max-width: 700px;
+}
+
+.campo-item {
+  background: #fc4b08;
+  color: white;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.titulo-campo {
+  font-size: 14px;
+  opacity: .8;
+}
+
+.icono-edit {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Icono mostrar/ocultar contraseña */
+.icono-ver {
+  position: absolute;
+  right: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .membresia-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .precio {
+    margin-right: 0;
+  }
+  
+  .membresia-card p {
+    text-align: center;
+  }
+  
+  .tabs-usuario {
+    flex-wrap: wrap;
+  }
+  
+  .tabs-usuario .tab {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+}

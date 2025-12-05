@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pago de Membresía</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sauce+One&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <!-- CSS -->
+   <link rel="stylesheet" href="/style/style.css">
+  <link rel="stylesheet" href="/style/pagomembre.css" />
+  <link rel="stylesheet" href="/style/pago-membresia.css" />
+  <link rel="stylesheet" href="/style/main.css" />
+ 
+  <link rel="stylesheet" href="/style/btnBack.css">
+  <link rel="stylesheet" href="/style/styleHeaderFooter.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="container-fluid pt-3 contenedor-nav">
+        <div class="row">
+
+          <!-- LOGO -->
+          <div class="col-2">
+            <a href="#">
+              <img class="navbar-brand-img" src="/images/LogoUpsitos.png" alt="Logo">
+            </a>
+          </div>
+
+          <!-- BUSCADOR -->
+          <div class="tabs-usuario">
+          <a href="../infousuario.html" class="tab">Información de usuario</a>
+          <a href="pagomenbre.html" class="tab active">Membresía</a>
+          <a href="../compraconcretadas.html" class="tab">Compras</a>
+          <a href="estadistica.html" class="tab">Estadísticas</a>
+          </div>
+
+          <!-- ICONOS DERECHA -->
+          <div class="col-2 text-end herramientas d-flex justify-content-end">
+
+            <!-- BOTÓN USUARIO -->
+            <button type="button" class="btn border-0 bg-transparent me-3" onclick="window.location.href='../infousuario.html'">
+              <img class="img-user" src="/images/usuario.png" alt="Usuario" style="width:35px; height:35px;">
+            </button>
+
+            <!-- BOTÓN CAMPANA -->
+            <button type="button" class="btn border-0 bg-transparent me-2" onclick="window.location.href='#'">
+              <img class="img-notificacion" src="/images/campana (2).png" alt="Notificaciones"
+                style="width:30px; height:30px;">
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Botón regresar -->
+  <a id="return" class="btn-regresar">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+  <!-- Tabs -->
+  
+
+  <!-- CONTENIDO -->
+  <section id="contenidoMembresia" class="contenido text-center mt-4">
+
+    <h2>Pago de membresía</h2>
+
+    <!-- Vista de selección de plan -->
+    <div id="vistaPlan" class="vista-activa">
+      <div class="membresia-card">
+        <div class="precio">$3</div>
+        <div class="separador-vertical"></div>
+        <p>Publicar tres productos al día por una semana</p>
+        <div class="radio-wrapper">
+          <input type="radio" name="membresia" value="1" id="plan1">
+          <label for="plan1" class="radio-custom"></label>
+        </div>
+      </div>
+
+      <div class="membresia-card">
+        <div class="precio">$5</div>
+        <div class="separador-vertical"></div>
+        <p>Publicar ilimitadamente productos por una semana y si eres de las primeras cuatro personas en pagar tu publicación aparecerá en el carrusel de imágenes</p>
+        <div class="radio-wrapper">
+          <input type="radio" name="membresia" value="2" id="plan2">
+          <label for="plan2" class="radio-custom"></label>
+        </div>
+      </div>
+
+      <button class="btn-pagar" id="btnContinuarPago">Pagar membresía</button>
+    </div>
+
+    <!-- Vista de formulario de pago -->
+    <div id="vistaPago" class="vista-oculta">
+      <div class="contenedor-pago">
+        <div class="fila-info">
+          <span class="label-info">Total:</span>
+          <span class="valor-info" id="totalPago">$00</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="fila-info">
+          <span class="label-info">Tipo de pago:</span>
+          <div class="botones-tipo-pago">
+            <button class="btn-tipo-pago" id="btnTransferencia" data-tipo="transferencia">
+              Transferencia
+              <div class="radio-wrapper">
+                <div class="radio-custom"></div>
+              </div>
+            </button>
+            <button class="btn-tipo-pago" id="btnEfectivo" data-tipo="efectivo">
+              Efectivo
+              <div class="radio-wrapper">
+                <div class="radio-custom"></div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <hr class="separador">
+
+        <!-- Sección de transferencia -->
+        <div id="seccionTransferencia" class="seccion-pago oculto">
+          <!-- <div class="fila-info">
+            <span class="label-info">Titular de la cuenta:</span>
+            <span class="valor-info">Nombre</span>
+          </div>
+
+          <hr class="separador">
+
+          <div class="fila-info">
+            <span class="label-info">Número de cuenta:</span>
+            <span class="valor-info">00000000000</span>
+          </div>
+
+          <hr class="separador"> -->
+
+          <div class="subir-evidencia">
+            <input type="file" id="inputEvidencia" accept="image/*" class="input-file-hidden">
+            <label for="inputEvidencia" class="label-subir-archivo">
+              <i class="fas fa-image fa-4x"></i>
+              <p>Adjuntar imagen de la transferencia</p>
+            </label>
+            <div id="previewEvidencia" class="preview-imagen oculto"></div>
+          </div>
+
+          <div id="errorEvidencia" class="mensaje-error oculto">
+            <i class="fas fa-exclamation-circle"></i>
+            <span>Campo obligatorio</span>
+          </div>
+        </div>
+
+        <!-- Sección de efectivo -->
+        <div id="seccionEfectivo" class="seccion-pago oculto">
+          <div class="fila-info">
+            <span class="label-info">Horario de pago:</span>
+            <span class="valor-info">00:00</span>
+          </div>
+
+          <hr class="separador">
+
+          <div class="fila-info">
+            <span class="label-info">Lugar de pago:</span>
+            <span class="valor-info">Exterior de la universidad</span>
+          </div>
+
+          <div id="errorTipoPago" class="mensaje-error oculto">
+            <i class="fas fa-exclamation-circle"></i>
+            <span>Campo obligatorio</span>
+          </div>
+        </div>
+
+        <hr class="separador">
+
+        <button class="btn-pagar" id="btnFinalizarCompra">Finalizar compra</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Modal de éxito -->
+  <div id="modalExito" class="modal-overlay oculto">
+    <div class="modal-contenido">
+      <div class="icono-exito">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2>Pago exitoso</h2>
+      <p>Tu solicitud de membresía ha sido enviada. Espera la aprobación del administrador.</p>
+      <button class="btn-cerrar-modal" id="btnCerrarModal">Entendido</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="pie-pagina">
+        <div class="footer-content">
+            <div class="row align-items-center">
+                <!-- Columna 1: Logo y redes sociales -->
+                <div class="col-lg-4 col-md-6 footer-section">
+                    <div class="footer-logo">
+                        <span>🛒</span>
+                        <span>Upsitos Market</span>
+                    </div>
+                    <div class="redes-sociales">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <img src="/images/instragram.png" alt="Instagram">
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <img src="/images/facebook.png" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Contacto -->
+                <div class="col-lg-8 col-md-6 footer-section">
+                    <h3 class="footer-titulo">Contacto</h3>
+                    <div class="d-flex flex-wrap gap-4">
+                        <div class="contacto-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:9613064346">961 306 4346</a>
+                        </div>
+                        <div class="contacto-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:251243@ids.upchiapas.edu.mx">251243@ids.upchiapas.edu.mx</a>
+                        </div>
+                        <div class="contacto-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Universidad Politécnica de Chiapas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="footer-bottom">
+                <p class="mb-0">
+                    © 2024 Upsitos Market. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+  <script type="module" src="/js/pagomenbre.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,278 @@
+.contenedor-nav{
+    background-color: #FC4B08;
+}
+.img-fluid{
+    width: 70px;
+    height: 70px;
+}
+.herramientas{
+    display: flex;
+    justify-content: flex-end;
+}
+.position-relative {
+    /* Asegura que el botón se posicione en relación al formulario */
+    position: relative;
+}
+
+.form-control-search {
+            height: 50px;
+            padding: 12px 55px 12px 20px;
+            font-size: 16px;
+            border: 2px solid transparent;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            background-color: white;
+        }
+
+        .form-control-search:focus {
+            outline: none;
+            border-color: #fc4b08;
+            box-shadow: 0 6px 20px rgba(252, 75, 8, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .form-control-search::placeholder {
+            color: #999;
+            font-weight: 400;
+        }
+
+        .btn-search-icon {
+            position: absolute;
+            top: 50%;
+            right: 8px;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, #fc4b08 0%, #e63900 100%);
+            border: none;
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 5;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(252, 75, 8, 0.3);
+            padding: 0;
+        }
+
+        .btn-search-icon:hover {
+            transform: translateY(-50%) scale(1.1);
+            box-shadow: 0 4px 12px rgba(252, 75, 8, 0.5);
+        }
+
+        .btn-search-icon:active {
+            transform: translateY(-50%) scale(0.95);
+        }
+
+        .img-search {
+            width: 18px;
+            height: 18px;
+            filter: brightness(0) invert(1);
+        }
+
+        /* Ocultar el texto "search" del botón */
+        .btn-search-icon {
+            font-size: 0;
+        }
+.btn-admin-icon{
+    background: transparent;
+    border: none;
+}
+.btn-notiifcacion-icon{
+    background: transparent;
+    border: none;
+}
+.img-user{
+    width: 30px;
+    height: 30px;
+}
+.img-notificacion{
+    width: 30px;
+    height: 30px;
+}
+
+/* FOOTER */
+    .pie-pagina {
+            background: linear-gradient(135deg, #fc4b08 0%, #e63900 100%);
+            color: white;
+            padding: 30px 0 15px 0;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .footer-section {
+            margin-bottom: 20px;
+        }
+
+        .footer-logo {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .footer-descripcion {
+            font-size: 13px;
+            opacity: 0.9;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        .footer-titulo {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .footer-titulo::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: white;
+            border-radius: 2px;
+        }
+
+        .contacto-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .contacto-item i {
+            width: 20px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .contacto-item a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .contacto-item a:hover {
+            opacity: 0.8;
+        }
+
+        .redes-sociales {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .social-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+
+        .social-icon img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            filter: brightness(0) invert(1);
+        }
+
+        .social-icon:hover {
+            background-color: white;
+            transform: translateY(-3px);
+        }
+
+        .social-icon:hover img {
+            filter: brightness(0) invert(0);
+        }
+
+        .footer-bottom {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .footer-link {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-link:hover {
+            opacity: 0.8;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .footer-titulo::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-section {
+                text-align: center;
+            }
+
+            .contacto-item {
+                justify-content: center;
+            }
+
+            .redes-sociales {
+                justify-content: center;
+            }
+        }
+
+    /* RESPONSIVE */
+    @media (max-width: 576px) {
+      .contenedor-login {
+        margin: 20px;
+        padding: 30px 20px;
+      }
+
+      .avatar-circle {
+        width: 100px;
+        height: 100px;
+      }
+
+      .avatar-circle i {
+        font-size: 50px;
+      }
+    }
